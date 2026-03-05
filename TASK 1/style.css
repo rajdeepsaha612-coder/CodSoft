@@ -1,0 +1,206 @@
+/* ===============================
+   GLOBAL RESET
+================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(to bottom, #f0f9ff, #ffffff);
+    color: #0f172a;
+    line-height: 1.7;
+}
+
+/* ===============================
+   HEADER
+================================ */
+.main-header,
+header {
+    background: linear-gradient(135deg, #0284c7, #38bdf8);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+header h1 {
+    font-size: 52px;
+    font-weight: 900;
+    letter-spacing: 5px;
+}
+
+header p {
+    margin-top: 14px;
+    font-size: 20px;
+    font-style: italic;
+    color: #e0f2fe;
+}
+
+/* ===============================
+   SECTION BASE
+================================ */
+section {
+    background: white;
+    width: 90%;
+    max-width: 950px;
+    margin: 60px auto;
+    padding: 45px;
+    border-radius: 20px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.08);
+}
+
+/* ===============================
+   HEADING HIGHLIGHT
+================================ */
+h2 {
+    font-size: 30px;
+    color: #0284c7;
+    margin-bottom: 30px;
+    position: relative;
+    padding-left: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+h2::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 5px;
+    width: 7px;
+    height: 32px;
+    background: linear-gradient(#38bdf8, #0284c7);
+    border-radius: 4px;
+}
+
+/* ===============================
+   ABOUT - EXTRA LARGE PROFILE PHOTO
+================================ */
+#about {
+    text-align: center;
+}
+
+#about img {
+    width: 340px;
+    height: 340px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 35px auto;
+    border: 8px solid #38bdf8;
+    box-shadow: 0 25px 60px rgba(56, 189, 248, 0.7);
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+#about img:hover {
+    transform: scale(1.12);
+    box-shadow: 0 35px 80px rgba(56, 189, 248, 0.9);
+}
+
+#about p {
+    font-size: 17px;
+    max-width: 720px;
+    margin: auto;
+}
+
+/* ===============================
+   SKILLS
+================================ */
+#skills ul {
+    list-style: none;
+}
+
+#skills li {
+    background: #e0f2fe;
+    padding: 15px 22px;
+    margin-bottom: 14px;
+    border-radius: 12px;
+    font-weight: 600;
+    color: #075985;
+    transition: transform 0.3s ease;
+}
+
+#skills li:hover {
+    transform: translateX(10px);
+}
+
+/* ===============================
+   PROJECTS – FLOWCHART / LOOP STYLE
+================================ */
+#projects {
+    position: relative;
+}
+
+.project {
+    background: #f0f9ff;
+    padding: 25px;
+    margin: 30px 0;
+    border-radius: 16px;
+    position: relative;
+    border-left: 6px solid #38bdf8;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+}
+
+/* Flow arrow */
+.project::after {
+    content: "↓";
+    position: absolute;
+    bottom: -35px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 28px;
+    color: #38bdf8;
+}
+
+.project:last-child::after {
+    content: "";
+}
+
+.project h3 {
+    color: #0284c7;
+    margin-bottom: 10px;
+}
+
+/* ===============================
+   RESUME BUTTON
+================================ */
+#resume {
+    text-align: center;
+}
+
+#resume a {
+    background: linear-gradient(135deg, #38bdf8, #0284c7);
+    color: white;
+    padding: 16px 34px;
+    border-radius: 40px;
+    text-decoration: none;
+    font-weight: 700;
+    letter-spacing: 1px;
+    box-shadow: 0 15px 35px rgba(56,189,248,0.5);
+    transition: transform 0.3s ease;
+}
+
+#resume a:hover {
+    transform: translateY(-5px);
+}
+
+/* ===============================
+   CONTACT
+================================ */
+#contact p {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+/* ===============================
+   FOOTER
+================================ */
+footer {
+    background: linear-gradient(135deg, #0284c7, #38bdf8);
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 60px;
+    font-size: 15px;
+}

@@ -1,0 +1,116 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #1a1a40, #0f3460, #16213e);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Calculator Body */
+.calculator {
+    width: 360px;
+    padding: 25px;
+    border-radius: 25px;
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(15px);
+    box-shadow:
+        0 0 25px rgba(0, 255, 255, 0.4),
+        0 0 50px rgba(255, 0, 255, 0.2);
+}
+
+/* Display */
+.display-box {
+    background: linear-gradient(135deg, #00f2fe, #4facfe);
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.4);
+}
+
+#display {
+    width: 100%;
+    height: 60px;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: 32px;
+    color: #fff;
+    text-align: right;
+    font-weight: bold;
+}
+
+/* Buttons Grid */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+/* Common Button Style */
+button {
+    height: 65px;
+    border: none;
+    border-radius: 15px;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.25s;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+}
+
+/* Numbers */
+.number {
+    background: linear-gradient(135deg, #fdfbfb, #ebedee);
+    color: #333;
+}
+
+.number:hover {
+    transform: scale(1.08);
+}
+
+/* Operators */
+.operator {
+    background: linear-gradient(135deg, #ff512f, #dd2476);
+    color: white;
+}
+
+.operator:hover {
+    box-shadow: 0 0 15px #ff2f92;
+}
+
+/* Plus Button */
+.plus {
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+}
+
+/* Equal Button */
+.equal {
+    background: linear-gradient(135deg, #38ef7d, #11998e);
+    color: white;
+    grid-row: span 2;
+}
+
+.equal:hover {
+    box-shadow: 0 0 20px #38ef7d;
+}
+
+/* Clear Button */
+.clear {
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    color: white;
+}
+
+.clear:hover {
+    box-shadow: 0 0 15px #ff4b2b;
+}
+
+/* Zero Button */
+.zero {
+    grid-column: span 2;
+}

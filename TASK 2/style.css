@@ -1,0 +1,159 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',Roboto,sans-serif;
+}
+
+body{
+    background:#f5f3ff;
+}
+
+/* Header */
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:22px 70px;
+    background:#2a014a;
+    position:sticky;
+    top:0;
+}
+
+/* Logo */
+.logo{
+    font-size:30px;
+    font-weight:800;
+    background:linear-gradient(120deg,#ffd700,#ffb700);
+    -webkit-background-clip:text;
+    color:transparent;
+}
+
+/* Navbar */
+nav a{
+    color:white;
+    margin-left:30px;
+    text-decoration:none;
+    position:relative;
+}
+
+nav a::after{
+    content:"";
+    width:0%;
+    height:2px;
+    background:#ffd700;
+    position:absolute;
+    left:0;
+    bottom:-5px;
+    transition:0.3s;
+}
+
+nav a:hover::after{
+    width:100%;
+}
+
+/* Hero */
+.hero{
+    height:85vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    background:linear-gradient(120deg,#3a0ca3,#7209b7);
+}
+
+.hero-text h1{
+    font-size:56px;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    margin-bottom:35px;
+}
+
+.hero-buttons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+/* Buttons glowing */
+.primary-btn,
+.secondary-btn{
+    padding:15px 45px;
+    border-radius:30px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+/* Get Started */
+.primary-btn{
+    border:none;
+    background:linear-gradient(120deg,#ffd700,#ffb700);
+    color:black;
+    box-shadow:0 0 15px rgba(255,215,0,0.6);
+}
+
+.primary-btn:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 35px rgba(255,215,0,0.9);
+}
+
+/* Learn More */
+.secondary-btn{
+    border:2px solid white;
+    background:transparent;
+    color:white;
+    box-shadow:0 0 15px rgba(255,255,255,0.6);
+}
+
+.secondary-btn:hover{
+    background:white;
+    color:#2a014a;
+    transform:scale(1.08);
+    box-shadow:0 0 35px rgba(255,255,255,0.9);
+}
+
+/* Features */
+.features{
+    padding:90px 80px;
+    text-align:center;
+}
+
+.features h2{
+    font-size:36px;
+    margin-bottom:60px;
+    color:#2a014a;
+}
+
+.feature-container{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+}
+
+.feature-box{
+    background:white;
+    padding:40px;
+    width:300px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+    transition:0.35s;
+}
+
+.feature-box:hover{
+    transform:translateY(-12px);
+    box-shadow:0 20px 45px rgba(0,0,0,0.15);
+}
+
+/* Footer */
+footer{
+    background:#2a014a;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+
